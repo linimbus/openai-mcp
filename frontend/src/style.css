@@ -1,0 +1,60 @@
+:root {
+  font-family: "DM Sans", "Noto Sans SC", sans-serif;
+  color: #17211d;
+  background: #f6f7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f6f7f5; }
+button, input, textarea { font: inherit; }
+
+.topbar {
+  height: 66px;
+  padding: 0 max(calc((100vw - 920px) / 2), 24px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #e7ebe8;
+}
+.brand { display: flex; gap: 10px; align-items: center; color: #17211d; text-decoration: none; font-size: 15px; letter-spacing: -.3px; }
+.brand-mark { width: 27px; height: 27px; display: grid; place-items: center; border-radius: 8px; background: #157b55; color: #fff; font-weight: 700; }
+.page { width: min(760px, calc(100% - 36px)); margin: 55px auto 42px; }
+.intro { margin-bottom: 29px; }
+.eyebrow { color: #157b55; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; }
+.intro h1.ant-typography { margin: 9px 0 8px; font-size: clamp(26px, 5vw, 34px); letter-spacing: -1.2px; font-weight: 600; }
+.intro-copy { color: #78827d; line-height: 1.75; }
+.section-card { margin-bottom: 15px; border-radius: 12px; box-shadow: 0 3px 12px #1c36240a; }
+.section-card > .ant-card-body { padding: 25px 27px; }
+.section-heading { display: flex; gap: 14px; align-items: center; margin-bottom: 23px; }
+.step { display: grid; place-items: center; width: 35px; height: 35px; flex: 0 0 35px; border-radius: 10px; background: #eaf5ef; color: #157b55; font-weight: 700; font-size: 11px; }
+.section-title { flex: 1; min-width: 0; }
+.section-title h4.ant-typography { margin: 0 0 4px; font-size: 16px; }
+.section-title .ant-typography-secondary { font-size: 12px; }
+.field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.field > label { font-size: 12px; font-weight: 600; }
+.field-note { font-size: 11px; }
+.model-list { width: 100%; }
+.model-card { width: 100%; border: 1px solid #e7ebe8; border-radius: 9px; padding: 15px; background: #fcfdfc; }
+.model-topline { display: flex; gap: 12px; align-items: flex-end; }
+.model-id { flex: 1; }
+.tool-preview { display: flex; gap: 9px; align-items: center; margin-top: 13px; font-size: 10px; }
+.tool-preview code, .endpoint code { color: #256d50; background: #edf5f0; border-radius: 5px; padding: 5px 8px; font-size: 11px; overflow-wrap: anywhere; }
+.empty-state { padding: 23px 10px; text-align: center; color: #9aa39e; font-size: 12px; background: #fafbfa; border: 1px dashed #e2e8e4; border-radius: 8px; }
+.save-row { display: flex; justify-content: flex-end; margin: 2px 0 16px; }
+.connection-card .section-heading { margin-bottom: 18px; }
+.endpoint { display: flex; align-items: center; gap: 12px; background: #f7faf8; border: 1px solid #e7ebe8; border-radius: 8px; padding: 9px 10px 9px 13px; }
+.endpoint code { flex: 1; padding: 0; background: none; font-size: 12px; }
+.footnote { display: block; margin-top: 12px; font-size: 11px; line-height: 1.65; }
+footer { text-align: center; color: #9ba39e; font-size: 10px; margin-top: 25px; }
+
+@media (max-width: 560px) {
+  .topbar { padding: 0 18px; }
+  .page { margin-top: 36px; width: calc(100% - 28px); }
+  .section-card > .ant-card-body { padding: 20px 17px; }
+  .section-heading { gap: 10px; }
+  .section-title .ant-typography-secondary { line-height: 1.5; }
+  .model-topline { align-items: flex-start; }
+}

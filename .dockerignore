@@ -1,0 +1,8 @@
+.git
+.gitignore
+.dockerignore
+config.json
+frontend/node_modules
+frontend/dist
+web/dist
+*.log
